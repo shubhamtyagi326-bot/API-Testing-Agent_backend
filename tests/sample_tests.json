@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Get All Users",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users",
+    "expected_status": 200,
+    "response_time_ms": 3000,
+    "required_fields": ["id", "name", "email", "username"],
+    "tags": ["users", "smoke"]
+  },
+  {
+    "name": "Get Single User",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users/1",
+    "expected_status": 200,
+    "response_time_ms": 2000,
+    "required_fields": ["id", "name", "email"],
+    "expected_body": {
+      "id": 1,
+      "name": "Leanne Graham"
+    },
+    "tags": ["users", "smoke"]
+  },
+  {
+    "name": "Get All Posts",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/posts",
+    "expected_status": 200,
+    "response_time_ms": 3000,
+    "required_fields": ["id", "title", "body", "userId"],
+    "tags": ["posts"]
+  },
+  {
+    "name": "Get Single Post",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "expected_status": 200,
+    "response_time_ms": 2000,
+    "required_fields": ["id", "title", "body", "userId"],
+    "tags": ["posts", "smoke"]
+  },
+  {
+    "name": "Create Post",
+    "method": "POST",
+    "url": "https://jsonplaceholder.typicode.com/posts",
+    "expected_status": 201,
+    "response_time_ms": 3000,
+    "body": {
+      "title": "Test Post",
+      "body": "This is a test post from the API Testing Agent",
+      "userId": 1
+    },
+    "required_fields": ["id", "title", "body", "userId"],
+    "tags": ["posts", "write"]
+  },
+  {
+    "name": "Update Post (PUT)",
+    "method": "PUT",
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "expected_status": 200,
+    "response_time_ms": 3000,
+    "body": {
+      "id": 1,
+      "title": "Updated Title",
+      "body": "Updated body content",
+      "userId": 1
+    },
+    "required_fields": ["id", "title", "body", "userId"],
+    "tags": ["posts", "write"]
+  },
+  {
+    "name": "Delete Post",
+    "method": "DELETE",
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "expected_status": 200,
+    "response_time_ms": 2000,
+    "tags": ["posts", "write"]
+  },
+  {
+    "name": "Get Comments for Post",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/posts/1/comments",
+    "expected_status": 200,
+    "response_time_ms": 3000,
+    "required_fields": ["id", "name", "email", "body"],
+    "tags": ["comments"]
+  },
+  {
+    "name": "Get Todos",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/todos",
+    "expected_status": 200,
+    "response_time_ms": 3000,
+    "required_fields": ["id", "title", "completed", "userId"],
+    "tags": ["todos"]
+  },
+  {
+    "name": "Intentional Failure — Wrong Status",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users",
+    "expected_status": 404,
+    "response_time_ms": 2000,
+    "tags": ["negative-test"],
+    "_comment": "This test is INTENDED to fail — the endpoint returns 200, not 404"
+  },
+  {
+    "name": "Intentional Failure — Missing Field",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users/1",
+    "expected_status": 200,
+    "response_time_ms": 2000,
+    "required_fields": ["id", "name", "nonexistent_field"],
+    "tags": ["negative-test"],
+    "_comment": "This test is INTENDED to fail — nonexistent_field is not in the response"
+  },
+  {
+    "name": "Skipped Test Example",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/photos",
+    "expected_status": 200,
+    "response_time_ms": 5000,
+    "skip": true,
+    "tags": ["skip"]
+  }
+]

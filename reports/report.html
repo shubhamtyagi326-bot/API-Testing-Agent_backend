@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API Test Report</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600;700&display=swap');
+    :root{--bg:#0d0f14;--surface:#161921;--border:#252a35;--text:#e2e8f0;
+          --muted:#64748b;--green:#22c55e;--red:#ef4444;--yellow:#f59e0b;
+          --blue:#3b82f6;--purple:#a855f7;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding:2rem}
+    header{max-width:1100px;margin:0 auto 2.5rem;border-bottom:1px solid var(--border);padding-bottom:1.5rem}
+    header h1{font-size:1.75rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:.25rem}
+    .meta{color:var(--muted);font-size:.85rem;font-family:'IBM Plex Mono',monospace}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;max-width:1100px;margin:0 auto 2.5rem}
+    .stat-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.25rem 1.5rem}
+    .stat-card .label{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.4rem}
+    .stat-card .value{font-size:2rem;font-weight:700;font-family:'IBM Plex Mono',monospace}
+    .stat-card.green .value{color:var(--green)}.stat-card.red .value{color:var(--red)}
+    .stat-card.yellow .value{color:var(--yellow)}.stat-card.blue .value{color:var(--blue)}
+    .table-wrap{max-width:1100px;margin:0 auto;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+    table{width:100%;border-collapse:collapse}
+    thead th{padding:.9rem 1.25rem;text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-bottom:1px solid var(--border);background:#111318}
+    tbody tr{border-bottom:1px solid var(--border);transition:background .15s}
+    tbody tr:last-child{border-bottom:none}
+    tbody tr:hover{background:#1a1e28}
+    tbody tr.fail-row{background:rgba(239,68,68,.05)}
+    tbody tr.error-row{background:rgba(245,158,11,.05)}
+    td{padding:.85rem 1.25rem;vertical-align:top;font-size:.88rem}
+    .badge{display:inline-block;padding:.2rem .65rem;border-radius:999px;font-size:.7rem;font-weight:700;font-family:'IBM Plex Mono',monospace;letter-spacing:.05em}
+    .badge.pass{background:rgba(34,197,94,.15);color:var(--green)}
+    .badge.fail{background:rgba(239,68,68,.15);color:var(--red)}
+    .badge.error{background:rgba(245,158,11,.15);color:var(--yellow)}
+    .reason{font-size:.78rem;color:var(--red);margin-top:.3rem;opacity:.85}
+    .method{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:rgba(59,130,246,.12);color:var(--blue);font-size:.75rem;font-family:'IBM Plex Mono',monospace;font-weight:600}
+    .mono{font-family:'IBM Plex Mono',monospace}
+    .tag{display:inline-block;padding:.1rem .45rem;border-radius:4px;background:rgba(168,85,247,.12);color:var(--purple);font-size:.7rem;margin-right:.25rem}
+    footer{max-width:1100px;margin:2rem auto 0;text-align:center;color:var(--muted);font-size:.78rem;font-family:'IBM Plex Mono',monospace}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚡ API Test Report</h1>
+    <div class="meta">Generated at 2026-03-31T10:09:59.776850+00:00</div>
+  </header>
+  <div class="stats">
+    <div class="stat-card blue"><div class="label">Total Tests</div><div class="value">2</div></div>
+    <div class="stat-card green"><div class="label">Passed</div><div class="value">2</div></div>
+    <div class="stat-card red"><div class="label">Failed</div><div class="value">0</div></div>
+    <div class="stat-card yellow"><div class="label">Errors</div><div class="value">0</div></div>
+    <div class="stat-card green"><div class="label">Pass Rate</div><div class="value">100.0%</div></div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Status</th><th>Test Name</th><th>Method</th><th>HTTP Code</th><th>Time</th><th>Tags</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="badge pass">PASS</span></td>
+          <td><strong>Test</strong></td>
+          <td><code class="method">GET</code></td>
+          <td class="mono">200</td>
+          <td class="mono">438 ms</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><span class="badge pass">PASS</span></td>
+          <td><strong>test2</strong></td>
+          <td><code class="method">GET</code></td>
+          <td class="mono">200</td>
+          <td class="mono">440 ms</td>
+          <td></td>
+        </tr></tbody>
+    </table>
+  </div>
+  <footer>API Testing Agent &nbsp;·&nbsp; Python + requests</footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Test",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users/1",
+    "expected_status": 200,
+    "response_time_ms": 3000.0,
+    "required_fields": [],
+    "body": null,
+    "headers": {},
+    "params": {},
+    "tags": []
+  },
+  {
+    "name": "test2",
+    "method": "GET",
+    "url": "https://jsonplaceholder.typicode.com/users",
+    "expected_status": 200,
+    "response_time_ms": 3000.0,
+    "required_fields": [],
+    "body": null,
+    "headers": {},
+    "params": {},
+    "tags": []
+  }
+]

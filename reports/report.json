@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-03-31T10:09:59.776608+00:00",
+  "summary": {
+    "total_tests": 2,
+    "passed": 2,
+    "failed": 0,
+    "errors": 0,
+    "pass_rate": "100.0%"
+  },
+  "results": [
+    {
+      "test": "Test",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "status": "PASSED",
+      "http_status": 200,
+      "response_time_ms": 437.71,
+      "tags": []
+    },
+    {
+      "test": "test2",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users",
+      "status": "PASSED",
+      "http_status": 200,
+      "response_time_ms": 439.55,
+      "tags": []
+    }
+  ],
+  "failures": []
+}
